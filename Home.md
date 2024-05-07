@@ -9,6 +9,7 @@
 
 ![image](https://github.com/AlbertProfe/Chat/assets/20115148/f187b7d1-f60b-4c24-805f-8f101d046ded)
 
+test it at: [WebSocketKing](https://websocketking.com/)
 
 ### Routes & Websocket format
 
