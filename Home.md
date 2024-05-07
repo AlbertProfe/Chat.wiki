@@ -4,6 +4,7 @@
 
 ![image](https://github.com/AlbertProfe/Chat/assets/20115148/5b441aaf-d73d-4774-bb70-b09fe662e32f)
 
+Lab reference: [Lab#RE05-1](https://albertprofe.dev/reactjs/rjslab5-1.html)
 
 ### WSS endpoint server
 
