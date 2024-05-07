@@ -2,13 +2,13 @@
 
 ## Architecture
 
-![AWSLambdaandDynamoDBArchitecturepng](file:///home/albert/MyProjects/ReactProject/myChat/documentation/AWS-Lambda-and-DynamoDB-Architecture.png?msec=1715077553963)
+![image](https://github.com/AlbertProfe/Chat/assets/20115148/5b441aaf-d73d-4774-bb70-b09fe662e32f)
+
 
 ### WSS endpoint server
 
-```js
-wss://4rytv4evb2.execute-api.eu-central-1.amazonaws.com/test
-```
+![image](https://github.com/AlbertProfe/Chat/assets/20115148/f187b7d1-f60b-4c24-805f-8f101d046ded)
+
 
 ### Routes & Websocket format
 
