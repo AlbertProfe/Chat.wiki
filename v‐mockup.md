@@ -8,7 +8,7 @@
 - [Button](https://react.semantic-ui.com/elements/button/)
 - [Icon](https://react.semantic-ui.com/elements/icon/)
 - [Feed](https://react.semantic-ui.com/views/feed/)
-- [Image](vhttps://react.semantic-ui.com/elements/image/)
+- [Image](https://react.semantic-ui.com/elements/image/)
 - [Input](https://react.semantic-ui.com/elements/input/)
 - [Grid](https://react.semantic-ui.com/collections/grid/)
 - [Segment](https://react.semantic-ui.com/elements/segment/)
