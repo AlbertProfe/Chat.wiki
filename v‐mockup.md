@@ -1,4 +1,19 @@
 
+# Chat Semantic
+
+![image](https://github.com/AlbertProfe/Chat/assets/20115148/d788507e-beaf-48ce-b85a-bbfa1ebf2857)
+
+# References
+
+- [![image](https://github.com/AlbertProfe/Chat/assets/20115148/d788507e-beaf-48ce-b85a-bbfa1ebf2857)](Button)
+- [Icon](https://react.semantic-ui.com/elements/icon/)
+- [Feed](https://react.semantic-ui.com/views/feed/)
+- [Image](vhttps://react.semantic-ui.com/elements/image/)
+- [Input](https://react.semantic-ui.com/elements/input/)
+- [Grid](https://react.semantic-ui.com/collections/grid/)
+- [Segment](https://react.semantic-ui.com/elements/segment/)
+
+# Code
 
 ```jsx
 import {
@@ -25,7 +40,7 @@ import {
   Button,
 } from "semantic-ui-react";
 
-const GridExampleDividedNumber = () => (
+const Chat = () => (
   <Container
     style={{
       border: "1px solid #ccc",
@@ -316,6 +331,6 @@ const GridExampleDividedNumber = () => (
   </Container>
 );
 
-export default GridExampleDividedNumber;
+export default Chat;
 
 ```
