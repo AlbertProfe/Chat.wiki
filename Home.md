@@ -3,7 +3,7 @@ Welcome to the `chat-react-sematnic` wiki!
 # Abstract
 
 
-The integration of the `AWS` backend with the ReactJS frontend with `WebSockets` forms a cohesive and efficient web application framework.
+The integration of the `AWS` backend with the **ReactJS** frontend with **WebSockets** forms a cohesive and efficient web application framework.
 
 ![image](https://github.com/AlbertProfe/Chat/assets/20115148/5b441aaf-d73d-4774-bb70-b09fe662e32f)
 
