@@ -3,7 +3,7 @@ Welcome to the `chat-react-sematnic` wiki!
 # Abstract
 
 
-The integration of the `AWS `backend with the ReactJS frontend with `websockets` forms a cohesive and efficient web application framework.
+The integration of the `AWS` backend with the ReactJS frontend with `WebSockets` forms a cohesive and efficient web application framework.
 
 ![image](https://github.com/AlbertProfe/Chat/assets/20115148/5b441aaf-d73d-4774-bb70-b09fe662e32f)
 
@@ -12,7 +12,7 @@ The integration of the `AWS `backend with the ReactJS frontend with `websockets`
 
 | Project Version | Commit |  Code Version | Commit |
 | -- | -- | -- | -- |
-| [project v0.1](https://github.com/AlbertProfe/simulations/wiki/simulations-v0.1) | create Spring Boot project, @Controller, @RestController and a *fake array* of `simulation` objects at @Service |   [GitHub code v0.1](https://github.com/AlbertProfe/simulations/tree/aa6160619d70a162ffc846c9c97d1cf3fac70ec8)   |  [aa6160](https://github.com/AlbertProfe/simulations/commit/aa6160619d70a162ffc846c9c97d1cf3fac70ec8) |
+| [project v0.0](https://github.com/AlbertProfe/simulations/wiki/0.0-chat-‐-create) | create Vite React project |   [GitHub code v0.1]()   |  [todo]() |
 
 # How to execute
 
