@@ -42,6 +42,10 @@ npm install
 
 The project includes: to-do
 
+# Test
+
+![image](https://github.com/AlbertProfe/Chat/assets/20115148/8e50d90f-4965-4184-be08-2b64c903bac6)
+
 
 # AWS
 
