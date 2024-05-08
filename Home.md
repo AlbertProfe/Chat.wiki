@@ -67,7 +67,7 @@ In React, you can leverage the power of WebSockets by using libraries like Socke
 # CSS
 
 - [Semantic UI React The official Semantic-UI-React integration.](https://react.semantic-ui.com/)
-- [shacdn/ui Build your component library](https://ui.shadcn.com/)
+- [shadcn/ui Build your component library](https://ui.shadcn.com/)
 
 
 # mongoDB
