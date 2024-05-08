@@ -40,7 +40,6 @@ npm install
 
 - Lab reference: [Lab#RE05-1](https://albertprofe.dev/reactjs/rjslab5-1.html)
 
-The project includes: to-do
 
 # Test
 
@@ -49,13 +48,13 @@ The project includes: to-do
 
 # AWS
 
-aWS, Amazon Web Services, architecture as a server-side:
+AWS, Amazon Web Services, architecture as a server-side:
 
 - Lambda
 - DynamoDB
 - API Gateway
-- Cloudwatch
-- IAM
+- [Amazon CloudWatch](https://aws.amazon.com/cloudwatch/)
+- [AWS Identity and Access Management](https://aws.amazon.com/iam/)
 
 # WebSockets
 
