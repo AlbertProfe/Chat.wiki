@@ -2,13 +2,11 @@ Welcome to the `chat-react-sematnic` wiki!
 
 # Abstract
 
-
 The integration of the `AWS` backend with the **ReactJS** frontend with **WebSockets** forms a cohesive and efficient web application framework.
 
 ![image](https://github.com/AlbertProfe/Chat/assets/20115148/5b441aaf-d73d-4774-bb70-b09fe662e32f)
 
 # Code iterations
-
 
 | Project Version | Commit |  Code Version | Commit |
 | -- | -- | -- | -- |
@@ -40,22 +38,28 @@ npm install
 > - Hooks: `useReducer`, `useState`, `useContext`
 > - Semantic CSS
 
+- Lab reference: [Lab#RE05-1](https://albertprofe.dev/reactjs/rjslab5-1.html)
 
-
-
-
-The project includes:
-
-to-do
+The project includes: to-do
 
 
 # AWS
 
-to-do
+aWS, Amazon Web Services, architecture as a server-side:
+
+- Lambda
+- DynamoDB
+- API Gateway
+- Cloudwatch
+- IAM
 
 # WebSockets
 
-to-do
+WebSockets is a communication protocol that enables real-time, bidirectional communication between a client (usually a web browser) and a server. It provides a persistent connection that allows for efficient data exchange without the need for repeated HTTP requests.
+
+WebSockets are particularly useful for applications that require instant updates, such as real-time chat applications, collaborative editing tools, and live data streaming.
+
+In React, you can leverage the power of WebSockets by using libraries like Socket.IO or the native WebSocket API. These libraries enable you to establish a WebSocket connection, send and receive messages, and handle events for seamless real-time communication in your React applications.
 
 # CSS
 
