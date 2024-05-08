@@ -16,7 +16,7 @@ The integration of the `AWS` backend with the **ReactJS** frontend with **WebSoc
 |  | create Vite React project |   [GitHub code v0.0.0](https://github.com/AlbertProfe/Chat/tree/a4ef78c46e9bbe6f5180db8bbb2b35cddd751b96)   |  [a4ef7](https://github.com/AlbertProfe/Chat/commit/a4ef78c46e9bbe6f5180db8bbb2b35cddd751b96) |
 |  | add layout and dependencies |   [GitHub code v0.0.1]()   |  [todo]() |
 |  | add css  |   [GitHub code v0.0.2]()   |  [todo]() |
-| [project v0.1](https://github.com/AlbertProfe/Chat/wiki/v0.1-chat-connect-and-enter) | `Components and SocketProvider.js` |     |   |
+| [project v0.1](https://github.com/AlbertProfe/Chat/wiki/v0.1-chat-connect-and-enter) | Components and `SocketProvider.js` |   [GitHub code v0.1]()   |  [todo]()  |
 
 # How to execute
 
