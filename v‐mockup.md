@@ -5,7 +5,7 @@
 
 # References
 
-- [![image](https://github.com/AlbertProfe/Chat/assets/20115148/d788507e-beaf-48ce-b85a-bbfa1ebf2857)](Button)
+- [Button](https://react.semantic-ui.com/elements/button/)
 - [Icon](https://react.semantic-ui.com/elements/icon/)
 - [Feed](https://react.semantic-ui.com/views/feed/)
 - [Image](vhttps://react.semantic-ui.com/elements/image/)
