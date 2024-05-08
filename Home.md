@@ -4,6 +4,9 @@ Welcome to the `chat-react-sematnic` wiki!
 
 The integration of the `AWS` backend with the **ReactJS** frontend with **WebSockets** forms a cohesive and efficient web application framework.
 
+![image](https://github.com/AlbertProfe/Chat/assets/20115148/d788507e-beaf-48ce-b85a-bbfa1ebf2857)
+
+
 ![image](https://github.com/AlbertProfe/Chat/assets/20115148/2de91a3d-faff-4c36-bef9-67ee755cd24d)
 
 - [Shadcn Chat](https://www.builtatlightspeed.com/theme/jakobhoeg-shadcn-chat)
