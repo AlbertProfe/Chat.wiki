@@ -12,7 +12,7 @@ The integration of the `AWS` backend with the **ReactJS** frontend with **WebSoc
 
 | Project Version | Commit |  Code Version | Commit |
 | -- | -- | -- | -- |
-| [project v0.0](https://github.com/AlbertProfe/Chat/wiki/v0.0-chat-%E2%80%90-create) | create Vite React project |   [GitHub code v0.1]()   |  [todo]() |
+| [project v0.0](https://github.com/AlbertProfe/Chat/wiki/v0.0-chat-create) | create Vite React project |   [GitHub code v0.1]()   |  [todo]() |
 
 # How to execute
 
