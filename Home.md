@@ -32,9 +32,12 @@ npm install
 
 > [!NOTE]
 > This project is a React application created using Vite, with dependencies including:
-> - 
+> - Websockets to connect with AWS Server
+> - Hooks: `useReducer`, `useState`, `useContext`
+> - Semantic CSS
 
->
+
+
 
 
 The project includes:
