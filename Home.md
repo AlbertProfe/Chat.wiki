@@ -73,7 +73,26 @@ In React, you can leverage the power of WebSockets by using libraries like Socke
 
 # CSS
 
+## Semantic UI React
+
+Principles:
+
+- No animation dependencies
+- Simple declarative component APIs vs brittle HTML markup
+- Complete keyboard support
+- Complete SUI component definition support
+- Completely documented
+- Completely tested
+- Accessible
+
+```
+npm i semantic-ui-react
+```
+- [npm semantic-ui-react](https://www.npmjs.com/package/semantic-ui-react)
 - [Semantic UI React The official Semantic-UI-React integration.](https://react.semantic-ui.com/)
+
+## shadcn UI
+
 - [shadcn/ui Build your component library](https://ui.shadcn.com/)
 
 
