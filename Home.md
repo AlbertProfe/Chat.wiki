@@ -65,7 +65,8 @@ AWS, Amazon Web Services, architecture as a server-side:
 
 # WebSockets
 
-WebSockets is a communication protocol that enables real-time, bidirectional communication between a client (usually a web browser) and a server. It provides a persistent connection that allows for efficient data exchange without the need for repeated HTTP requests.
+> [!NOTE]
+> WebSockets is a **communication protocol that enables real-time, bidirectional communication** between a client (usually a web browser) and a server. It provides a persistent connection that allows for efficient data exchange without the need for repeated HTTP requests.
 
 WebSockets are particularly useful for applications that require instant updates, such as real-time chat applications, collaborative editing tools, and live data streaming.
 
