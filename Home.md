@@ -6,10 +6,6 @@ The integration of the `AWS` backend with the **ReactJS** frontend with **WebSoc
 
 ![image](https://github.com/AlbertProfe/Chat/assets/20115148/d788507e-beaf-48ce-b85a-bbfa1ebf2857)
 
-
-
-![image](https://github.com/AlbertProfe/Chat/assets/20115148/5b441aaf-d73d-4774-bb70-b09fe662e32f)
-
 # Code iterations
 
 | Project Version | Commit |  Code Version | Commit |
