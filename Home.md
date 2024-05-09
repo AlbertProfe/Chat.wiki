@@ -13,7 +13,7 @@ The integration of the `AWS` backend with the **ReactJS** frontend with **WebSoc
 | [project v0.0](https://github.com/AlbertProfe/Chat/wiki/v0.0-chat-create) | Create Vite React project, add dependencies, layout and CSS |     |   |
 |  | create Vite React project |   [GitHub code v0.0.0](https://github.com/AlbertProfe/Chat/tree/a4ef78c46e9bbe6f5180db8bbb2b35cddd751b96)   |  [a4ef7](https://github.com/AlbertProfe/Chat/commit/a4ef78c46e9bbe6f5180db8bbb2b35cddd751b96) |
 |  | add layout and dependencies |   [GitHub code v0.0.1]()   |  [8fc147](https://github.com/AlbertProfe/Chat/commit/8fc147d5370451aa3369d19a7bcc2f1a160277f7) |
-|  | add css  |   [GitHub code v0.0.2](https://github.com/AlbertProfe/Chat/tree/8fc147d5370451aa3369d19a7bcc2f1a160277f7)   |  [todo]() |
+|  | add `semantic` css **placeholder chat** |   [GitHub code v0.0.2](https://github.com/AlbertProfe/Chat/tree/8fc147d5370451aa3369d19a7bcc2f1a160277f7)   |  [todo]() |
 | [project v0.1](https://github.com/AlbertProfe/Chat/wiki/v0.1-chat-connect-and-enter) | Components and `SocketProvider.js` |   [GitHub code v0.1]()   |  [todo]()  |
 
 # How to execute
