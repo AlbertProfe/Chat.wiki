@@ -16,6 +16,11 @@ The integration of the `AWS` backend with the **ReactJS** frontend with **WebSoc
 |  | add `semantic` css **placeholder chat** |   [GitHub code v0.0.2](https://github.com/AlbertProfe/Chat/tree/d389c3eab1d561173a93620949d857733967cd46)   |  [d389c3](https://github.com/AlbertProfe/Chat/commit/d389c3eab1d561173a93620949d857733967cd46) |
 | [project v0.1](https://github.com/AlbertProfe/Chat/wiki/v0.1-chat-connect-and-enter) | Components and `SocketProvider.js` |   [GitHub code v0.1]()   |  [todo]()  |
 
+## New features
+
+![image](https://github.com/AlbertProfe/Chat/assets/20115148/4fea5671-dd31-4761-a6b5-edf4cc1be7da)
+
+
 # How to execute
 
 First at all, clone: 
