@@ -25,6 +25,8 @@ We are going to use this **[Lab#RE05-1](https://albertprofe.dev/reactjs/rjslab5-
 - [Lab deployed](https://master.dj1bx5o7owp59.amplifyapp.com/chat) on Amplify AWS
 - [GitHub code](https://github.com/AlbertProfe/mychat) React & SocketProvider
 
+Before this new four features we **should populate the DynamoDB with fake contacts and fake conversations.**
+
 ![image](https://github.com/AlbertProfe/Chat/assets/20115148/4fea5671-dd31-4761-a6b5-edf4cc1be7da)
 
 
