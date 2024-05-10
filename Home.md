@@ -18,6 +18,12 @@ The integration of the `AWS` backend with the **ReactJS** frontend with **WebSoc
 
 ## New features
 
+We are going to use this **[Lab#RE05-1](https://albertprofe.dev/reactjs/rjslab5-1.html)** _as a camp base_ from where develop new features:
+
+- Lab reference: [Lab#RE05-1](https://albertprofe.dev/reactjs/rjslab5-1.html)
+- [Code AWS](https://github.com/AlbertProfe/cifochat)
+- [Lab deployed on Amplify AWS](https://master.dj1bx5o7owp59.amplifyapp.com/chat)
+
 ![image](https://github.com/AlbertProfe/Chat/assets/20115148/4fea5671-dd31-4761-a6b5-edf4cc1be7da)
 
 
