@@ -16,7 +16,7 @@ The integration of the `AWS` backend with the **ReactJS** frontend with **WebSoc
 |  | add `semantic` css **placeholder chat** |   [GitHub code v0.0.2](https://github.com/AlbertProfe/Chat/tree/d389c3eab1d561173a93620949d857733967cd46)   |  [d389c3](https://github.com/AlbertProfe/Chat/commit/d389c3eab1d561173a93620949d857733967cd46) |
 | [project v0.1](https://github.com/AlbertProfe/Chat/wiki/v0.1-chat-connect-and-enter) | Components and `SocketProvider.js` |      |   |
 |  | `ChatSandBox` new domain and `SocketProvider.js` |   [GitHub code v0.1.0](https://github.com/AlbertProfe/Chat/tree/3da95ac0078e531013f20641cdb19ee4e56fec32)   |  [3da95a](https://github.com/AlbertProfe/Chat/commit/3da95ac0078e531013f20641cdb19ee4e56fec32)  |
-|  |  `SocketProvider.js` and tree component **chat by component** |   [GitHub code v0.1.1]()   |  [todo]()  |
+|  |  `SocketProvider.js` and tree component **chat by component** |   [GitHub code v0.1.1](https://github.com/AlbertProfe/Chat/tree/20b2d7f04188ddbc96ca7a523ea9b17ed59726dd)   |  [20b2d7](https://github.com/AlbertProfe/Chat/commit/20b2d7f04188ddbc96ca7a523ea9b17ed59726dd)  |
 |  |  `SocketProvider.js` and implementation of context with socket actions |   [GitHub code v0.1.2]()   |  [todo]()  |
 
 ## New features
