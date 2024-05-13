@@ -17,8 +17,8 @@ The integration of the `AWS` backend with the **ReactJS** frontend with **WebSoc
 | [project v0.1](https://github.com/AlbertProfe/Chat/wiki/v0.1-socketprovider) | Components and `SocketProvider.js` |      |   |
 |  | `ChatSandBox` new domain and `SocketProvider.js` |   [GitHub code v0.1.0](https://github.com/AlbertProfe/Chat/tree/3da95ac0078e531013f20641cdb19ee4e56fec32)   |  [3da95a](https://github.com/AlbertProfe/Chat/commit/3da95ac0078e531013f20641cdb19ee4e56fec32)  |
 |  |  `SocketProvider.js` and tree component **chat by component** |   [GitHub code v0.1.1](https://github.com/AlbertProfe/Chat/tree/20b2d7f04188ddbc96ca7a523ea9b17ed59726dd)   |  [20b2d7](https://github.com/AlbertProfe/Chat/commit/20b2d7f04188ddbc96ca7a523ea9b17ed59726dd)  |
-|  |  `SocketProvider.js` and implementation of ****fake-login**** with socket actions |   [GitHub code v0.1.2](https://github.com/AlbertProfe/Chat/tree/81be51443b00fe505a13388b006bc4a3956ba1ee)   |  [81be514](https://github.com/AlbertProfe/Chat/commit/81be51443b00fe505a13388b006bc4a3956ba1ee)  |
-|  |  `SocketProvider.js` and implementation of ****fake-login**** with socket actions |   [GitHub code v0.1.3]()   |  [todo]()  |
+|  |  `SocketProvider.js` and implementation of **fake-login** with socket actions |   [GitHub code v0.1.2](https://github.com/AlbertProfe/Chat/tree/81be51443b00fe505a13388b006bc4a3956ba1ee)   |  [81be514](https://github.com/AlbertProfe/Chat/commit/81be51443b00fe505a13388b006bc4a3956ba1ee)  |
+|  |  `SocketProvider.js` and implementation of **conversation** with socket actions |   [GitHub code v0.1.3]()   |  [todo]()  |
 
 ## New features
 
