@@ -17,7 +17,7 @@ The integration of the `AWS` backend with the **ReactJS** frontend with **WebSoc
 | [project v0.1](https://github.com/AlbertProfe/Chat/wiki/v0.1-chat-connect-and-enter) | Components and `SocketProvider.js` |      |   |
 |  | `ChatSandBox` new domain and `SocketProvider.js` |   [GitHub code v0.1.0](https://github.com/AlbertProfe/Chat/tree/3da95ac0078e531013f20641cdb19ee4e56fec32)   |  [3da95a](https://github.com/AlbertProfe/Chat/commit/3da95ac0078e531013f20641cdb19ee4e56fec32)  |
 |  |  `SocketProvider.js` and tree component **chat by component** |   [GitHub code v0.1.1]()   |  [todo]()  |
-|  |  `SocketProvider.js` and implementation of context with socket actions |   [GitHub code v0.1.1]()   |  [todo]()  |
+|  |  `SocketProvider.js` and implementation of context with socket actions |   [GitHub code v0.1.2]()   |  [todo]()  |
 
 ## New features
 
