@@ -23,7 +23,7 @@ The integration of the `AWS` backend with the **ReactJS** frontend with **WebSoc
 |  |  `SocketProvider.js` and implementation of **decoupled conversation & Semantic** with socket actions |   [GitHub code v0.1.5](https://github.com/AlbertProfe/Chat/tree/29390c7acc174fa1dc9c6be6aac645f15b60ffd9)   |  [29390c](https://github.com/AlbertProfe/Chat/commit/29390c7acc174fa1dc9c6be6aac645f15b60ffd9)  |
 | [project v0.2](https://github.com/AlbertProfe/Chat/wiki/v0.2-fetch-contacts) | Fetch contacts & groups, `chatMenu.jsx` |      |   |
 |  | Fetch `logged in` message & create `user` **literal Object** |   [GitHub code v0.2.0](https://github.com/AlbertProfe/Chat/tree/59ffde9c2a7ebc893804af98baaee127eef9c7f4)   |  [59ffd](https://github.com/AlbertProfe/Chat/commit/59ffde9c2a7ebc893804af98baaee127eef9c7f4)  |
-|  | Fetch contacts & groups, `chatMenu.jsx` |   [GitHub code v0.2.1]()   |  [todo]()  |
+|  | Fetch & display **chats** on `ChatMenu` |   [GitHub code v0.2.1](https://github.com/AlbertProfe/Chat/tree/cb06cd9a3aed212483367b9c3b37c8dcd20dd82f)   |  [cb06c](https://github.com/AlbertProfe/Chat/commit/cb06cd9a3aed212483367b9c3b37c8dcd20dd82f)  |
 |  | Fetch contacts & groups, `chatMenu.jsx` |   [GitHub code v0.2.2]()   |  [todo]()  |
 
 ## New features
