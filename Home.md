@@ -27,7 +27,7 @@ The integration of the `AWS` backend with the **ReactJS** frontend with **WebSoc
 |  | Select chat from chats, `ContactsList.jsx` |   [GitHub code v0.2.2](https://github.com/AlbertProfe/Chat/tree/dcaa8de03a132bcbf34a97f6c35951de18caeb9a)   |  [dcaa8](https://github.com/AlbertProfe/Chat/commit/dcaa8de03a132bcbf34a97f6c35951de18caeb9a)  |
 |  | **Set chat on sever AWS** connections table `activeConnectionsPool` by `login` websocket |   [GitHub code v0.2.3](https://github.com/AlbertProfe/Chat/tree/8205964abc46365a43764bcc1b11891746830d29)   |  [82059](https://github.com/AlbertProfe/Chat/commit/8205964abc46365a43764bcc1b11891746830d29)  |
 |  | Saving Conversation to Local Storage |   [GitHub code v0.2.4](https://github.com/AlbertProfe/Chat/tree/6f71ae63d960d1a6c0a91220e676f1dee51cad0a)   |  [6f71ae](https://github.com/AlbertProfe/Chat/commit/6f71ae63d960d1a6c0a91220e676f1dee51cad0a)  |
-
+| [project v0.3](https://github.com/AlbertProfe/Chat/wiki/v0.3-chat-operations) | Create chat, add contact in `chatMenu.jsx` |      |   |
 
 
 ## New features
