@@ -1,4 +1,4 @@
-Welcome to the `chat-react-sematnic` wiki!
+Welcome to the `chat-react-semantic` wiki!
 
 # Abstract
 
