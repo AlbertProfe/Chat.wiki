@@ -30,8 +30,8 @@ The integration of the `AWS` backend with the **ReactJS** frontend with **WebSoc
 | [project v0.3](https://github.com/AlbertProfe/Chat/wiki/v0.3-create-chat) | Create chat in `ChatMenu.jsx` & `CreateChat.jsx` |      |   |
 |  |  Create chat and add contact **placeholders** in `ChatMenu.jsx` |   [GitHub code v0.3.0](https://github.com/AlbertProfe/Chat/tree/03523f82c90e92aa03a53b613c49a64e222499d6)   |  [03523f](https://github.com/AlbertProfe/Chat/commit/03523f82c90e92aa03a53b613c49a64e222499d6)  |
 |  |  Create chat `<Form />` in `CreateChat.jsx`    | [GitHub code v0.3.1](https://github.com/AlbertProfe/Chat/tree/b243d0695067bcd3b7ead0744d68bdb3f11367a9)   |  [b243d0](https://github.com/AlbertProfe/Chat/commit/b243d0695067bcd3b7ead0744d68bdb3f11367a9)  |
-|  |  Create chat **placeholders** in `ChatMenu.jsx` with **S3 AWS**  | [GitHub code v0.3.2]()   |  [todo]()  |
-|  |  Create chat **reducer operation** `ChatMenu.jsx` with **send**  | [GitHub code v0.3.3]()   |  [todo]()  |
+|  |  Create chat `<Form /> in `ChatMenu.jsx` with **S3 AWS** (API Rest or SDK)  | [GitHub code v0.3.2]()   |  [todo]()  |
+|  |  Create chat **reducer CREATE_CHAT operation** `ChatMenu.jsx` with **send** websocket | [GitHub code v0.3.3]()   |  [todo]()  |
 
 ## New features
 
