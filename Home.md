@@ -29,7 +29,7 @@ The integration of the `AWS` backend with the **ReactJS** frontend with **WebSoc
 |  | Saving `Conversation` to **Local Storage** |   [GitHub code v0.2.4](https://github.com/AlbertProfe/Chat/tree/6f71ae63d960d1a6c0a91220e676f1dee51cad0a)   |  [6f71ae](https://github.com/AlbertProfe/Chat/commit/6f71ae63d960d1a6c0a91220e676f1dee51cad0a)  |
 | [project v0.3](https://github.com/AlbertProfe/Chat/wiki/v0.3-chat-operations) | Create chat in `chatMenu.jsx` & `createChat.jsx` |      |   |
 |  |  Create chat and add contact **placeholders** in `chatMenu.jsx` |   [GitHub code v0.3.0](https://github.com/AlbertProfe/Chat/tree/03523f82c90e92aa03a53b613c49a64e222499d6)   |  [03523f](https://github.com/AlbertProfe/Chat/commit/03523f82c90e92aa03a53b613c49a64e222499d6)  |
-|  |  Create chat **placeholders** in `chatMenu.jsx` with `<Form />`  | [GitHub code v0.3.1](https://github.com/AlbertProfe/Chat/tree/b243d0695067bcd3b7ead0744d68bdb3f11367a9)   |  [b243d0](https://github.com/AlbertProfe/Chat/commit/b243d0695067bcd3b7ead0744d68bdb3f11367a9)  |
+|  |  Create chat `<Form />` in `chatMenu.jsx`    | [GitHub code v0.3.1](https://github.com/AlbertProfe/Chat/tree/b243d0695067bcd3b7ead0744d68bdb3f11367a9)   |  [b243d0](https://github.com/AlbertProfe/Chat/commit/b243d0695067bcd3b7ead0744d68bdb3f11367a9)  |
 |  |  Create chat **placeholders** in `chatMenu.jsx` with **S3 AWS**  | [GitHub code v0.3.2]()   |  [todo]()  |
 |  |  Create chat **reducer operation** `chatMenu.jsx` with **send**  | [GitHub code v0.3.3]()   |  [todo]()  |
 
