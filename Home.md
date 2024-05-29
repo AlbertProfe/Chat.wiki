@@ -29,11 +29,11 @@ The integration of the `AWS` backend with the **ReactJS** frontend with **WebSoc
 |  | Saving `Conversation` to **Local Storage** |   [GitHub code v0.2.4](https://github.com/AlbertProfe/Chat/tree/6f71ae63d960d1a6c0a91220e676f1dee51cad0a)   |  [6f71ae](https://github.com/AlbertProfe/Chat/commit/6f71ae63d960d1a6c0a91220e676f1dee51cad0a)  |
 | [project v0.3](https://github.com/AlbertProfe/Chat/wiki/v0.3-create-chat) | Create chat in `ChatMenu.jsx` & `CreateChat.jsx` |      |   |
 |  |  Create chat and add contact **placeholders** in `ChatMenu.jsx` |   [GitHub code v0.3.0](https://github.com/AlbertProfe/Chat/tree/03523f82c90e92aa03a53b613c49a64e222499d6)   |  [03523f](https://github.com/AlbertProfe/Chat/commit/03523f82c90e92aa03a53b613c49a64e222499d6)  |
-|  |  Create chat `<Form />` in `CreateChat.jsx`   | [GitHub code v0.3.1.1](https://github.com/AlbertProfe/Chat/tree/b243d0695067bcd3b7ead0744d68bdb3f11367a9)   |  [b243d0](https://github.com/AlbertProfe/Chat/commit/b243d0695067bcd3b7ead0744d68bdb3f11367a9)  |
-|  |  Create chat `<Form />` with CSS in `CreateChat.jsx`   | [GitHub code v0.3.1.2](https://github.com/AlbertProfe/Chat/tree/d724058c44d444a35f62078ef639c20ba1cc4637)   |  [d7240](https://github.com/AlbertProfe/Chat/commit/d724058c44d444a35f62078ef639c20ba1cc4637)  |
+|  |  Create chat: `<Form />` in `CreateChat.jsx`   | [GitHub code v0.3.1.1](https://github.com/AlbertProfe/Chat/tree/b243d0695067bcd3b7ead0744d68bdb3f11367a9)   |  [b243d0](https://github.com/AlbertProfe/Chat/commit/b243d0695067bcd3b7ead0744d68bdb3f11367a9)  |
+|  |  Create chat: `<Form />` with CSS in `CreateChat.jsx`   | [GitHub code v0.3.1.2](https://github.com/AlbertProfe/Chat/tree/d724058c44d444a35f62078ef639c20ba1cc4637)   |  [d7240](https://github.com/AlbertProfe/Chat/commit/d724058c44d444a35f62078ef639c20ba1cc4637)  |
 |  |  Create chat `<Form />` with CSS in `CreateChat.jsx`   | [GitHub code v0.3.1.3](https://github.com/AlbertProfe/Chat/tree/cd461d25566feacc3db0708bb78e664559939874)   |  [cd461d](https://github.com/AlbertProfe/Chat/commit/cd461d25566feacc3db0708bb78e664559939874)  |
-|  |  Create chat **Avatar** in `CreateChat.jsx`  with **S3 AWS** (API Rest or SDK)  | [GitHub code v0.3.2]()   |  [todo]()  |
-|  |  Create chat **reducer CREATE_CHAT operation** `ChatMenu.jsx` with **send** websocket | [GitHub code v0.3.3]()   |  [todo]()  |
+|  |  Create chat: **Avatar** in `CreateChat.jsx` with **S3 AWS** (API Rest or SDK)  | [GitHub code v0.3.2](https://github.com/AlbertProfe/Chat/tree/6bc5f0ecb1e32296378abb831fc066f6188134f5)   |  [6bc5f](https://github.com/AlbertProfe/Chat/commit/6bc5f0ecb1e32296378abb831fc066f6188134f5)  |
+|  |  Create chat: **reducer CREATE_CHAT operation** `ChatMenu.jsx` with **send** websocket | [GitHub code v0.3.3]()   |  [todo]()  |
 
 ## New features
 
