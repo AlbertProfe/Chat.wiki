@@ -35,7 +35,17 @@ The integration of the `AWS` backend with the **ReactJS** frontend with **WebSoc
 |  |  Create chat: **Avatar** in `CreateChat.jsx` with **S3 AWS** (API Rest or SDK)  | [GitHub code v0.3.2](https://github.com/AlbertProfe/Chat/tree/6bc5f0ecb1e32296378abb831fc066f6188134f5)   |  [6bc5f](https://github.com/AlbertProfe/Chat/commit/6bc5f0ecb1e32296378abb831fc066f6188134f5)  |
 |  |  Create chat: **reducer CREATE_CHAT operation** `ChatMenu.jsx` with **send** websocket | [GitHub code v0.3.3]()   |  [todo]()  |
 
-## New features
+# Summary
+
+> [!NOTE]
+> This project is a React application created using Vite, with dependencies including:
+> - Websockets to connect with AWS Server
+> - Hooks: `useReducer`, `useState`, `useContext`
+> - Semantic CSS
+
+- Lab reference: [Lab#RE05-1](https://albertprofe.dev/reactjs/rjslab5-1.html)
+
+## References
 
 We are going to use this **[Lab#RE05-1](https://albertprofe.dev/reactjs/rjslab5-1.html)** _as a camp base_ from where develop new features:
 
@@ -43,6 +53,9 @@ We are going to use this **[Lab#RE05-1](https://albertprofe.dev/reactjs/rjslab5-
 - Code [AWS Server](https://github.com/AlbertProfe/cifochat): Lambdas, DynamoDB, etc
 - [Lab deployed](https://master.dj1bx5o7owp59.amplifyapp.com/chat) on Amplify AWS
 - [GitHub code](https://github.com/AlbertProfe/mychat) React & SocketProvider
+
+
+## New features
 
 Before this new four features we **should populate the DynamoDB with fake contacts and fake conversations.**
 
@@ -63,15 +76,6 @@ Then, install all dependencies:
 npm install
 ```
 
-# Summary
-
-> [!NOTE]
-> This project is a React application created using Vite, with dependencies including:
-> - Websockets to connect with AWS Server
-> - Hooks: `useReducer`, `useState`, `useContext`
-> - Semantic CSS
-
-- Lab reference: [Lab#RE05-1](https://albertprofe.dev/reactjs/rjslab5-1.html)
 
 
 # Test
