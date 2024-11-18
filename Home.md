@@ -35,7 +35,9 @@ The integration of the `AWS` backend with the **ReactJS** frontend with **WebSoc
 |  |  Create chat: **Avatar** in `CreateChat.jsx` with **S3 AWS** (API Rest or SDK)  | [GitHub code v0.3.2](https://github.com/AlbertProfe/Chat/tree/6bc5f0ecb1e32296378abb831fc066f6188134f5)   |  [6bc5f](https://github.com/AlbertProfe/Chat/commit/6bc5f0ecb1e32296378abb831fc066f6188134f5)  |
 |  |  Create chat: **reducer CREATE_CHAT operation** `ChatMenu.jsx` with **send** websocket | [GitHub code v0.3.3]()   |  [todo]()  |
 
-# Summary
+# Project
+
+## Summary
 
 > [!NOTE]
 > This project is a React application created using Vite, with dependencies including:
@@ -43,7 +45,6 @@ The integration of the `AWS` backend with the **ReactJS** frontend with **WebSoc
 > - Hooks: `useReducer`, `useState`, `useContext`
 > - Semantic CSS
 
-- Lab reference: [Lab#RE05-1](https://albertprofe.dev/reactjs/rjslab5-1.html)
 
 ## References
 
